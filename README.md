@@ -76,6 +76,7 @@ Edit
 
 
 🛠 Technologies Used
+
 HTML5 – Page structure
 
 CSS3 – Styling & layout
@@ -84,7 +85,7 @@ JavaScript (optional) – For form enhancements and interactivity
 
 🌐 Live Demo
 
-🎯 Github: 
+🎯 Github: https://github.com/kumaradi9508/Codesoft-Task-02-/tree/main
 
 💡 Future Enhancements
 
